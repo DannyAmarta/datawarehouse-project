@@ -62,9 +62,9 @@ begin
 		PRINT '------------------------------------------------';
 		
 		SET @start_time = GETDATE();
-		PRINT '>> Truncating Table: bronze.erp_loc_a101';
-		TRUNCATE TABLE bronze.erp_loc_a101;
-		PRINT '>> Inserting Data Into: bronze.erp_loc_a101';
+		PRINT '>> Truncating Table: bronze.erp_cust_az12';
+		TRUNCATE TABLE bronze.erp_cust_az12;
+		PRINT '>> Inserting Data Into: bronze.erp_cust_az12';
 		bulk insert bronze.erp_cust_az12
 		from 'C:\sql-data-warehouse-project\datasets\source_erp\CUST_AZ12.csv'
 		with(
@@ -77,9 +77,9 @@ begin
 		PRINT '>> -------------';
 
 		SET @start_time = GETDATE();
-		PRINT '>> Truncating Table: bronze.erp_cust_az12';
-		TRUNCATE TABLE bronze.erp_cust_az12;
-		PRINT '>> Inserting Data Into: bronze.erp_cust_az12';
+		PRINT '>> Truncating Table: bronze.erp_loc_a101';
+		TRUNCATE TABLE bronze.erp_loc_a101;
+		PRINT '>> Inserting Data Into: bronze.erp_loc_a101';
 		bulk insert bronze.erp_loc_a101
 		from 'C:\sql-data-warehouse-project\datasets\source_erp\LOC_A101.csv'
 		with(
